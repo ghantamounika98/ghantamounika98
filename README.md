@@ -22,4 +22,4 @@ My work sits at the intersection of large language models and HPC systems — pa
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/mounika-ghanta) · mounikaghanta98@gmail.com
+[LinkedIn](https://linkedin.com/in/mounika-ghanta)
